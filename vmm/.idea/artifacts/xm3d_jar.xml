@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="xm3d:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/xm3d_jar</output-path>
+    <root id="archive" name="xm3d.jar">
+      <element id="module-output" name="vmm" />
+      <element id="directory" name="META-INF">
+        <element id="dir-copy" path="$PROJECT_DIR$/META-INF" />
+      </element>
+    </root>
+  </artifact>
+</component>
